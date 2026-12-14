@@ -1,0 +1,235 @@
+
+<!DOCTYPE html>
+<html lang="es-MX">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Empresarial | Granja La Villa Verde</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Granja La Villa Verde</h1>
+        <h2>Panel de Gestión Empresarial</h2>
+        <p>Zitácuaro, Michoacán, México</p>
+    </header>
+
+    <!-- Menú de navegación -->
+
+    <nav aria-label="Menú principal">
+        <a href="#resumen">Resumen</a>
+        <a href="#ventas">Ventas</a>
+        <a href="#inventario">Inventario</a>
+        <a href="#colaboradores">Colaboradores</a>
+    </nav>
+
+    <main>
+
+        <h2>Bienvenido al panel de control</h2>
+
+        <p>
+            Herramienta interactiva para el seguimiento de ventas,
+            inventarios y rendimiento de los colaboradores de la granja.
+        </p>
+
+        <p>Los datos utilizados son de demostración académica.</p>
+
+        <!-- Indicadores empresariales -->
+
+        <section id="resumen">
+
+            <h2>Resumen empresarial</h2>
+
+            <div class="indicadores">
+
+                <article class="tarjeta">
+                    <h3>Ventas semanales</h3>
+                    <p class="valor" id="totalVentas">$0.00</p>
+                    <p>Ingresos totales por venta de productos.</p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Inventario disponible</h3>
+                    <p class="valor" id="totalInventario">0</p>
+                    <p>Productos e insumos con existencias.</p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Rendimiento operativo</h3>
+                    <p class="valor" id="rendimiento">0%</p>
+                    <p>Cumplimiento de tareas asignadas.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Ventas y filtro interactivo -->
+
+        <section id="ventas">
+
+            <h2>Ventas semanales</h2>
+
+            <p>Consulta de los ingresos generados por cada producto.</p>
+
+            <div class="controles">
+
+                <label for="buscarVenta">Buscar producto:</label>
+
+                <input type="search" id="buscarVenta"
+                    placeholder="Escribe el nombre del producto">
+
+                <button type="button" id="limpiarBusqueda">
+                    Limpiar búsqueda
+                </button>
+
+            </div>
+
+            <p class="ayuda">
+                Escribe para filtrar los resultados.
+                Presiona Escape para limpiar la búsqueda.
+            </p>
+
+            <p id="resultadoBusqueda" role="status"></p>
+
+            <div class="tabla-contenedor">
+
+                <table aria-label="Detalle de ventas semanales">
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Producto</th>
+                            <th scope="col">Cantidad vendida</th>
+                            <th scope="col">Precio unitario</th>
+                            <th scope="col">Importe total</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tablaVentas"></tbody>
+
+                </table>
+
+            </div>
+
+            <p id="totalFiltrado"></p>
+
+            <!-- Gráfico interactivo -->
+
+            <h3>Ingresos por producto</h3>
+
+            <p class="ayuda">
+                Pasa el cursor sobre las barras o selecciónalas
+                para consultar información detallada.
+            </p>
+
+            <div id="graficoVentas"></div>
+
+            <p id="infoGrafico" class="informacion">
+                Pasa el cursor sobre una barra.
+            </p>
+
+            <p id="detalleGrafico" class="informacion" role="status">
+                Selecciona un producto para consultar su detalle.
+            </p>
+
+        </section>
+
+        <!-- Inventario y alertas -->
+
+        <section id="inventario">
+
+            <h2>Control de inventario</h2>
+
+            <p>
+                Seguimiento de las existencias de productos
+                e insumos necesarios para la operación de la granja.
+            </p>
+
+            <div class="alerta" id="alertaInventario" role="status">
+                Consultando existencias...
+            </div>
+
+            <button type="button" id="alternarInventario"
+                aria-controls="detalleInventario"
+                aria-expanded="true">
+                Ocultar inventario
+            </button>
+
+            <div id="detalleInventario">
+
+                <div class="tabla-contenedor">
+
+                    <table aria-label="Control de inventario">
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Producto o insumo</th>
+                                <th scope="col">Existencia</th>
+                                <th scope="col">Unidad</th>
+                                <th scope="col">Mínimo recomendado</th>
+                                <th scope="col">Estado</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="tablaInventario"></tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Rendimiento de colaboradores -->
+
+        <section id="colaboradores">
+
+            <h2>Rendimiento de colaboradores</h2>
+
+            <p>
+                Seguimiento del cumplimiento de las actividades
+                asignadas durante la semana.
+            </p>
+
+            <div class="tabla-contenedor">
+
+                <table aria-label="Rendimiento de colaboradores">
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Colaborador</th>
+                            <th scope="col">Tareas asignadas</th>
+                            <th scope="col">Tareas realizadas</th>
+                            <th scope="col">Cumplimiento</th>
+                            <th scope="col">Evaluación</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tablaColaboradores"></tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Granja La Villa Verde.</p>
+        <p>Proyecto académico UDEMEX - Unidad 2.</p>
+        <p>Desarrollado con HTML5, CSS, JavaScript y jQuery.</p>
+    </footer>
+
+    <!-- Primero se carga jQuery y después nuestro código -->
+
+    <script src="js/jquery.min.js"></script>
+    <script src="app.js"></script>
+
+</body>
+
+</html>

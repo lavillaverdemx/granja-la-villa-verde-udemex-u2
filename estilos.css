@@ -1,0 +1,349 @@
+
+/* Configuración general */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f0;
+    color: #26382d;
+}
+
+/* Encabezado */
+
+header {
+    background-color: #224f3b;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 10px;
+}
+
+header h2 {
+    font-size: 20px;
+    font-weight: normal;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+/* Menú de navegación */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: #183c2c;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: #397557;
+}
+
+/* Contenido principal */
+
+main {
+    width: 92%;
+    max-width: 1200px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.10);
+}
+
+main h2,
+main h3 {
+    color: #224f3b;
+}
+
+main p {
+    line-height: 1.6;
+}
+
+main section {
+    margin-top: 35px;
+}
+
+/* Tarjetas de indicadores */
+
+.indicadores {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.tarjeta {
+    background-color: #f2f5f0;
+    border-left: 5px solid #224f3b;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.tarjeta h3 {
+    margin-top: 0;
+}
+
+.valor {
+    font-size: 32px;
+    font-weight: bold;
+    color: #224f3b;
+}
+
+/* Tablas empresariales */
+
+.tabla-contenedor {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    min-width: 500px;
+}
+
+th {
+    background-color: #224f3b;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #dddddd;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f2f5f0;
+}
+
+tbody tr:hover {
+    background-color: #e4eee5;
+}
+
+/* Controles de búsqueda */
+
+.controles {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0 10px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    flex: 1;
+    min-width: 180px;
+    padding: 12px;
+    border: 1px solid #aabbaf;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #224f3b;
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #397557;
+}
+
+button:focus-visible,
+input:focus-visible,
+a:focus-visible {
+    outline: 3px solid #b58935;
+    outline-offset: 3px;
+}
+
+.ayuda {
+    color: #53665a;
+    font-size: 14px;
+}
+
+#totalFiltrado {
+    font-weight: bold;
+    text-align: right;
+}
+
+/* Gráfico interactivo */
+
+#graficoVentas {
+    background-color: #f2f5f0;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.barra-venta {
+    display: block;
+    width: 100%;
+    margin: 12px 0;
+    background-color: white;
+    color: #224f3b;
+    text-align: left;
+    border: 1px solid #cbd9ce;
+}
+
+.barra-venta:hover,
+.barra-activa {
+    background-color: #dcebdd;
+}
+
+.etiqueta-barra {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.pista-barra {
+    display: block;
+    width: 100%;
+    height: 24px;
+    background-color: #dce5dc;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.relleno-barra {
+    display: block;
+    height: 100%;
+    background-color: #397557;
+    border-radius: 4px;
+}
+
+.informacion {
+    background-color: #eef4ed;
+    border-left: 4px solid #224f3b;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+/* Estados y alertas */
+
+.estado {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.correcto {
+    background-color: #dff0df;
+    color: #245c32;
+}
+
+.precaucion {
+    background-color: #fff0c2;
+    color: #805300;
+}
+
+.critico {
+    background-color: #fce0e0;
+    color: #a12626;
+}
+
+.alerta {
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 6px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.alerta.critico {
+    border-left: 5px solid #a12626;
+}
+
+.alerta.correcto {
+    border-left: 5px solid #245c32;
+}
+
+/* Pie de página */
+
+footer {
+    background-color: #224f3b;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Adaptación para tabletas */
+
+@media (max-width: 900px) {
+    .indicadores {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Adaptación para celulares */
+
+@media (max-width: 600px) {
+
+    .indicadores {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        width: 95%;
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    .valor {
+        font-size: 28px;
+    }
+
+    .controles {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .controles input,
+    .controles button {
+        width: 100%;
+    }
+
+    nav a {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+}
